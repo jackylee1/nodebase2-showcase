@@ -1,0 +1,9 @@
+// Selected model excerpt from Nodebase2's Prisma schema.
+// Based on Code With Antonio's Nodebase tutorial.
+// No data, datasource URL, authentication schema, or credentials are included.
+// This fragment needs the original application's Prisma configuration.
+
+model Workflow {
+  id   String @id @default(cuid())
+  name String
+}
