@@ -10,10 +10,14 @@ This repository documents my progress building a workflow automation application
 - Investigated Sentry setup and dependency differences between Intel and Apple Silicon Macs.
 - Iterated on the sidebar and application layout.
 
+## Selected code example
+
+- [Workflow navigation](examples/workflow-navigation.tsx): a simplified excerpt from the learning project, illustrating grouped routes, active-path state, and collapsible sidebar UI. Authentication, billing controls, assets, and configuration are omitted. The example depends on Next.js, lucide-react, and the original sidebar primitives; it is not a standalone runnable application.
+
 ## What I am exploring
 
 My focus is understanding how a visual workflow interface, background execution, and application infrastructure fit together, and building incrementally rather than treating generated code as a finished product.
 
 ## Project scope
 
-This is a documentation-only showcase. The working repository remains private; no credentials, logs, configuration secrets, original tutorial source, or private commit history are included here. Credit for the tutorial and its original implementation belongs to Code With Antonio.
+This showcase contains the project description and selected reviewed code excerpts, not the full working repository. No credentials, logs, private configuration, or private commit history are intentionally included. Credit for the tutorial and its original implementation belongs to Code With Antonio.
